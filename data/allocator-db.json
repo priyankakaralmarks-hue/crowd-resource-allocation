@@ -1,0 +1,142 @@
+{
+  "resources": [
+    {
+      "id": "res-1",
+      "name": "Refurbished Laptops (Core i5 / 16GB)",
+      "category": "Laptops & Tech",
+      "totalQuantity": 25,
+      "allocatedQuantity": 10,
+      "availableQuantity": 15,
+      "unit": "units"
+    },
+    {
+      "id": "res-2",
+      "name": "Emergency Food Ration Kits (1-Month Supply)",
+      "category": "Food & Nutrition",
+      "totalQuantity": 100,
+      "allocatedQuantity": 40,
+      "availableQuantity": 60,
+      "unit": "kits"
+    },
+    {
+      "id": "res-3",
+      "name": "Medical & First Aid Relief Packs",
+      "category": "Medical & First Aid",
+      "totalQuantity": 50,
+      "allocatedQuantity": 15,
+      "availableQuantity": 35,
+      "unit": "packs"
+    },
+    {
+      "id": "res-4",
+      "name": "STEM Textbook & Notebook Grants",
+      "category": "Books & Supplies",
+      "totalQuantity": 60,
+      "allocatedQuantity": 20,
+      "availableQuantity": 40,
+      "unit": "sets"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-101",
+      "requesterName": "Elena Rostova",
+      "category": "Laptops & Tech",
+      "description": "Need a working laptop for software development bootcamp and remote computer science courses.",
+      "quantity": 1,
+      "urgency": "Critical",
+      "submissionDate": "2026-08-12T09:58:52.470Z",
+      "voteCount": 28,
+      "rankingScore": 92,
+      "scoreBreakdown": {
+        "votePoints": 50,
+        "urgencyPoints": 30,
+        "timePoints": 12,
+        "explanation": "Score Breakdown:\n• Community Votes: 28 votes = 50 / 50 pts (50% max weight)\n• Urgency Level: Critical = 30 / 30 pts (30% max weight)\n• Submission Priority: Submitted 2 days ago = 12 / 20 pts (20% max weight)\n• Total Ranking Score: 92 / 100"
+      },
+      "status": "Pending"
+    },
+    {
+      "id": "req-102",
+      "requesterName": "Marcus Vance",
+      "category": "Food & Nutrition",
+      "description": "Providing daily meal supplies for a community shelter supporting 35 displaced families.",
+      "quantity": 15,
+      "urgency": "Critical",
+      "submissionDate": "2026-08-02T09:58:52.470Z",
+      "voteCount": 34,
+      "rankingScore": 100,
+      "scoreBreakdown": {
+        "votePoints": 50,
+        "urgencyPoints": 30,
+        "timePoints": 20,
+        "explanation": "Score Breakdown:\n• Community Votes: 34 votes = 50 / 50 pts (50% max weight)\n• Urgency Level: Critical = 30 / 30 pts (30% max weight)\n• Submission Priority: Submitted 12 days ago = 20 / 20 pts (20% max weight)\n• Total Ranking Score: 100 / 100"
+      },
+      "status": "Allocated",
+      "allocatedAt": "2026-08-13T09:58:52.470Z"
+    },
+    {
+      "id": "req-103",
+      "requesterName": "Aisha Omar",
+      "category": "Medical & First Aid",
+      "description": "First aid kits and insulin cooling pouches for elderly neighborhood clinic patients.",
+      "quantity": 5,
+      "urgency": "High",
+      "submissionDate": "2026-08-13T09:58:52.470Z",
+      "voteCount": 19,
+      "rankingScore": 80.5,
+      "scoreBreakdown": {
+        "votePoints": 50,
+        "urgencyPoints": 22.5,
+        "timePoints": 8,
+        "explanation": "Score Breakdown:\n• Community Votes: 19 votes = 50 / 50 pts (50% max weight)\n• Urgency Level: High = 22.5 / 30 pts (30% max weight)\n• Submission Priority: Submitted 1 day ago = 8 / 20 pts (20% max weight)\n• Total Ranking Score: 80.5 / 100"
+      },
+      "status": "Pending"
+    },
+    {
+      "id": "req-104",
+      "requesterName": "David Chen",
+      "category": "Books & Supplies",
+      "description": "Textbooks and educational supplies for high school students preparing for university entrance exams.",
+      "quantity": 4,
+      "urgency": "High",
+      "submissionDate": "2026-08-14T04:58:52.470Z",
+      "voteCount": 12,
+      "rankingScore": 77.5,
+      "scoreBreakdown": {
+        "votePoints": 50,
+        "urgencyPoints": 22.5,
+        "timePoints": 5,
+        "explanation": "Score Breakdown:\n• Community Votes: 12 votes = 50 / 50 pts (50% max weight)\n• Urgency Level: High = 22.5 / 30 pts (30% max weight)\n• Submission Priority: Submitted 5 hours ago = 5 / 20 pts (20% max weight)\n• Total Ranking Score: 77.5 / 100"
+      },
+      "status": "Pending"
+    },
+    {
+      "id": "req-105",
+      "requesterName": "Sofia Gomez",
+      "category": "Laptops & Tech",
+      "description": "Tablet for primary school online learning modules.",
+      "quantity": 1,
+      "urgency": "Medium",
+      "submissionDate": "2026-08-14T06:58:52.470Z",
+      "voteCount": 6,
+      "rankingScore": 50,
+      "scoreBreakdown": {
+        "votePoints": 30,
+        "urgencyPoints": 15,
+        "timePoints": 5,
+        "explanation": "Score Breakdown:\n• Community Votes: 6 votes = 30 / 50 pts (50% max weight)\n• Urgency Level: Medium = 15 / 30 pts (30% max weight)\n• Submission Priority: Submitted 3 hours ago = 5 / 20 pts (20% max weight)\n• Total Ranking Score: 50 / 100"
+      },
+      "status": "Pending"
+    }
+  ],
+  "votes": {
+    "req-101": [
+      "demo-voter-1",
+      "demo-voter-2"
+    ],
+    "req-102": [
+      "demo-voter-3"
+    ]
+  }
+}
